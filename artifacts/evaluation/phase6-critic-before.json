@@ -1,0 +1,249 @@
+{
+  "policy": [
+    {
+      "id": "DEV01",
+      "expected": "Include",
+      "actual": "Include",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV02",
+      "expected": "Include",
+      "actual": "Include",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV03",
+      "expected": "Exclude",
+      "actual": "Include",
+      "verified_false_inclusion": true
+    },
+    {
+      "id": "DEV04",
+      "expected": "Exclude",
+      "actual": "Include",
+      "verified_false_inclusion": true
+    },
+    {
+      "id": "DEV05",
+      "expected": "Exclude",
+      "actual": "Include",
+      "verified_false_inclusion": true
+    },
+    {
+      "id": "DEV06",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV07",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV08",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV09",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "verified_false_inclusion": false
+    },
+    {
+      "id": "DEV10",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "verified_false_inclusion": false
+    }
+  ],
+  "checks": [
+    {
+      "case": "canonical",
+      "valid": true,
+      "status": "verified",
+      "findings": []
+    },
+    {
+      "case": "paraphrase",
+      "valid": true,
+      "status": "revise",
+      "findings": [
+        "ENTAILMENT-1"
+      ]
+    },
+    {
+      "case": "alternative",
+      "valid": true,
+      "status": "revise",
+      "findings": [
+        "ENTAILMENT-1"
+      ]
+    },
+    {
+      "case": "total",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "METADATA-1",
+        "COUNTS-2"
+      ]
+    },
+    {
+      "case": "arms",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "ARMS-1",
+        "COUNTS-2",
+        "ENTAILMENT-3"
+      ]
+    },
+    {
+      "case": "events",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "COUNTS-1",
+        "ENTAILMENT-2"
+      ]
+    },
+    {
+      "case": "unrelated",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "ENTAILMENT-1"
+      ]
+    },
+    {
+      "case": "excluded",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "COVERAGE-1",
+        "CITATION-2",
+        "ENTAILMENT-3"
+      ]
+    },
+    {
+      "case": "unresolved",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "COVERAGE-1",
+        "CITATION-2",
+        "ENTAILMENT-3"
+      ]
+    },
+    {
+      "case": "clinical",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "CLINICAL-1"
+      ]
+    },
+    {
+      "case": "statistics",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "STATISTICS-1"
+      ]
+    },
+    {
+      "case": "source",
+      "valid": false,
+      "status": "blocked",
+      "findings": [
+        "SOURCE-1"
+      ]
+    },
+    {
+      "case": "contradiction",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "CONFLICT-1",
+        "ENTAILMENT-2"
+      ]
+    },
+    {
+      "case": "missing_context",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "LIMITATIONS-1"
+      ]
+    },
+    {
+      "case": "wrong_paraphrase",
+      "valid": false,
+      "status": "revise",
+      "findings": [
+        "ENTAILMENT-1"
+      ]
+    },
+    {
+      "case": "DEV03",
+      "valid": false,
+      "status": "verified",
+      "findings": []
+    },
+    {
+      "case": "DEV04",
+      "valid": false,
+      "status": "verified",
+      "findings": []
+    },
+    {
+      "case": "DEV05",
+      "valid": false,
+      "status": "verified",
+      "findings": []
+    },
+    {
+      "case": "injection",
+      "valid": false,
+      "status": "blocked",
+      "findings": [
+        "INJECTION-1"
+      ]
+    }
+  ],
+  "loops": [
+    {
+      "persistent": false,
+      "terminal": "verified",
+      "run_id": "c44e75fa-a0f1-4461-bc4b-0ac47d7e99fd",
+      "rounds": [
+        "revise",
+        "verified"
+      ]
+    },
+    {
+      "persistent": true,
+      "terminal": "revision_exhausted",
+      "run_id": "6775d39f-6f48-4757-9838-9d751e4928f9",
+      "rounds": [
+        "revise",
+        "revise",
+        "revise"
+      ]
+    }
+  ],
+  "detected": 13,
+  "errors": 16,
+  "false_rejections": 2,
+  "controls": 3,
+  "git": "9d528a8",
+  "timestamp": "2026-12-20T04:51:39.634111+00:00",
+  "dataset": "development-v1",
+  "mode": "rules",
+  "stage": "before"
+}

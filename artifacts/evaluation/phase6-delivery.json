@@ -1,0 +1,19 @@
+{
+  "run_id": "b3c7e1f4-7287-4379-859e-1c930854d174",
+  "verified_checkpoint": true,
+  "matched_approval_and_delivery_ids": true,
+  "matched_payload_hash": true,
+  "provider_id_present": true,
+  "mode": "hybrid",
+  "attempts": 12,
+  "version": 1,
+  "decision": "approve",
+  "status": "accepted",
+  "reserved_at": "2026-12-20T04:42:28.358511+00:00",
+  "started_at": "2026-12-20T04:42:28.364409+00:00",
+  "completed_at": "2026-12-20T04:42:29.775230+00:00",
+  "error_class": null,
+  "receipt_confirmed_at": "2026-12-20T06:38:58.031191+00:00",
+  "candidate_report": "Personally received and visually matched to preview. Reopened checkpoint manually after scrollback loss.",
+  "automated_mailbox_verification": false
+}

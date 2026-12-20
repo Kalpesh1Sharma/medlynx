@@ -1,0 +1,237 @@
+{
+  "baseline_commit": "542cede",
+  "tested_platform": "Windows, Python 3.12.16, uv 0.13.14",
+  "phase7_baseline": {
+    "passed": 263,
+    "skipped": 0
+  },
+  "offline": {
+    "passed": 270,
+    "skipped": 2
+  },
+  "opt_in": {
+    "passed": 272,
+    "skipped": 0
+  },
+  "clean_offline": {
+    "passed": 270,
+    "skipped": 2
+  },
+  "test_counts": {
+    "tests.test_acceptance.test_finished_screening_and_round_labels": 1,
+    "tests.test_acceptance.test_google_refresh_attempt_budget": 1,
+    "tests.test_acceptance.test_identifiers_cannot_determine_verdict_or_attribution": 1,
+    "tests.test_acceptance.test_private_defaults_and_release_metrics": 1,
+    "tests.test_acceptance.test_token_redirect_stops_before_replay": 5,
+    "tests.test_approval.test_approval_and_replay": 1,
+    "tests.test_approval.test_changed_self_address": 1,
+    "tests.test_approval.test_concurrent_approval": 1,
+    "tests.test_approval.test_human_changes_recheck_budget_and_scope": 1,
+    "tests.test_approval.test_mutations_after_approval": 7,
+    "tests.test_approval.test_no_implicit_decision": 6,
+    "tests.test_approval.test_parallel_reservation": 1,
+    "tests.test_approval.test_process_loss_never_resends": 2,
+    "tests.test_approval.test_prompt_exact_confirmation": 1,
+    "tests.test_approval.test_restart_and_reject_in_new_interpreter": 1,
+    "tests.test_approval.test_scope_discards_previous_snapshot_on_missing_evidence": 2,
+    "tests.test_approval.test_unverified_and_injection": 1,
+    "tests.test_approval.test_wrong_decision_version": 1,
+    "tests.test_critic.test_bounded_repair_and_restart": 3,
+    "tests.test_critic.test_conflicting_event_witnesses_never_verify": 1,
+    "tests.test_critic.test_eligibility_and_provenance_defects_are_not_draft_repairs": 1,
+    "tests.test_critic.test_injection_blocks_workflow": 1,
+    "tests.test_critic.test_invalid_budget_stops_before_retrieval": 3,
+    "tests.test_critic.test_missing_context_and_misattribution": 1,
+    "tests.test_critic.test_model_cannot_overrule_source": 1,
+    "tests.test_critic.test_numbers_match_source_not_just_arithmetic": 4,
+    "tests.test_critic.test_partial_and_warnings": 1,
+    "tests.test_critic.test_prose_defects": 8,
+    "tests.test_critic.test_review_failure_closed": 2,
+    "tests.test_critic.test_row_defects": 10,
+    "tests.test_gmail.test_desktop_consent_only_send": 1,
+    "tests.test_gmail.test_git_exclusions": 1,
+    "tests.test_gmail.test_gmail_single_attempt_and_exact_mime": 9,
+    "tests.test_gmail.test_injection": 7,
+    "tests.test_gmail.test_missing_credentials_no_post": 1,
+    "tests.test_gmail.test_reject_invalid_oauth": 4,
+    "tests.test_gmail.test_revoked_refresh_does_not_send": 1,
+    "tests.test_phase6.test_background_is_not_randomized_intervention": 2,
+    "tests.test_phase6.test_correlated_negations": 3,
+    "tests.test_phase6.test_critic_challenges": 1,
+    "tests.test_phase6.test_export_requires_credential": 1,
+    "tests.test_phase6.test_failing_export_never_changes_state": 5,
+    "tests.test_phase6.test_index_still_requires_year": 1,
+    "tests.test_phase6.test_inspect_actual_outbound_bytes_and_readback": 1,
+    "tests.test_phase6.test_no_unapproved_or_raw_state_exports": 5,
+    "tests.test_phase6.test_original_corpus_ids_never_export": 1,
+    "tests.test_phase6.test_protected_files": 1,
+    "tests.test_phase6.test_reference_integrity": 1,
+    "tests.test_phase6.test_timeout_budget_and_long_public_input": 1,
+    "tests.test_phase6.test_undefined_precision_and_recall": 1,
+    "tests.test_pubmed.test_bad_fetch": 5,
+    "tests.test_pubmed.test_missing_and_duplicate_records": 1,
+    "tests.test_pubmed.test_no_matches": 1,
+    "tests.test_pubmed.test_permanent_or_deferred": 5,
+    "tests.test_pubmed.test_preserve_order_metadata_and_missing_abstract": 1,
+    "tests.test_pubmed.test_real_pubmed": 1,
+    "tests.test_pubmed.test_recent_and_limits": 1,
+    "tests.test_pubmed.test_retry_exhaustion": 1,
+    "tests.test_pubmed.test_retry_transient": 3,
+    "tests.test_screening.test_animal_adjective_and_subgroup_sizes": 1,
+    "tests.test_screening.test_assessment_oracle_and_cited_draft": 1,
+    "tests.test_screening.test_background_drug_requires_separate_comparison_evidence": 1,
+    "tests.test_screening.test_boundaries": 7,
+    "tests.test_screening.test_conflict_and_precedence": 1,
+    "tests.test_screening.test_correction_and_skip": 1,
+    "tests.test_screening.test_impossible_counts_fail": 1,
+    "tests.test_screening.test_independent_arm_and_duration": 1,
+    "tests.test_screening.test_local_provider_error": 2,
+    "tests.test_screening.test_local_provider_valid_mock_response": 1,
+    "tests.test_screening.test_negation": 4,
+    "tests.test_screening.test_no_abstract_and_date": 1,
+    "tests.test_screening.test_no_inference_from_arms_or_outcome": 1,
+    "tests.test_screening.test_per_arm_is_never_a_total": 2,
+    "tests.test_screening.test_reject_excluded_and_wrong_source": 1,
+    "tests.test_screening.test_scope": 8,
+    "tests.test_screening.test_untrusted_instruction": 1,
+    "tests.test_screening.test_unverified_extraction": 6,
+    "tests.test_screening.test_written_enrollment": 4,
+    "tests.test_search.test_cli_provider_failure": 1,
+    "tests.test_search.test_invalid_local_model_fails_closed": 1,
+    "tests.test_search.test_invalid_route_never_connects": 3,
+    "tests.test_semantic.test_hybrid_verification": 4,
+    "tests.test_semantic.test_mismatched_digest": 1,
+    "tests.test_synthetic.test_duplicates": 1,
+    "tests.test_synthetic.test_original_records_round_trip": 1,
+    "tests.test_synthetic.test_real_ranking_and_persistence": 1,
+    "tests.test_synthetic.test_reject_invalid_dataset": 5,
+    "tests.test_synthetic.test_source_isolation": 1,
+    "tests.test_trace_regions.test_bad_metadata_cannot_confirm_export": 5,
+    "tests.test_trace_regions.test_credential_precedence": 1,
+    "tests.test_trace_regions.test_delayed_indexing_only_retries_get": 2,
+    "tests.test_trace_regions.test_invalid_endpoint_before_secret_access": 12,
+    "tests.test_trace_regions.test_invalid_workspace_and_preview_do_not_read_key": 1,
+    "tests.test_trace_regions.test_refusal_no_redirect_retry_or_fallback": 10,
+    "tests.test_trace_regions.test_region_and_workspace_on_writes_and_reads": 4,
+    "tests.test_workflow.test_bad_provider_preserves_successes": 1,
+    "tests.test_workflow.test_public_route_does_not_forward_user_question": 1,
+    "tests.test_workflow.test_reject_mixed_retrieval": 1,
+    "tests.test_workflow.test_route_and_reopen": 4,
+    "tests.test_workflow.test_tracing_blocked": 1,
+    "tests.test_workflow.test_validate_before_search": 4,
+    "tests.test_workflow.test_zero_eligible": 1,
+    "tests.test_workstation.test_artifact_views_offline_and_missing_reports": 1,
+    "tests.test_workstation.test_exhausted_revision_workflow_is_blocked": 1,
+    "tests.test_workstation.test_html_and_export_safety": 1,
+    "tests.test_workstation.test_incomplete_results_never_export": 4,
+    "tests.test_workstation.test_invalid_never_runs": 4,
+    "tests.test_workstation.test_missing_run_and_reserved_ledger": 1,
+    "tests.test_workstation.test_pending_read_only_stale_and_reject": 1,
+    "tests.test_workstation.test_public_timeout_and_question_isolation": 1,
+    "tests.test_workstation.test_pubmed_screen": 1,
+    "tests.test_workstation.test_real_controlled_revision_and_history": 1,
+    "tests.test_workstation.test_screen_inspect_filter_evidence_and_reruns": 1,
+    "tests.test_workstation.test_ui_reads_controlled_delivery_without_resend": 3,
+    "tests.test_workstation.test_unavailable_models_and_lock": 1,
+    "tests.test_workstation.test_unknown_history_and_exception_redaction": 1
+  },
+  "clean_analysis_runs": [
+    {
+      "run_id": "4e138c28-2237-43a3-b444-445da91bdc93",
+      "terminal": "verified",
+      "decisions_matched": 8,
+      "reviews": [
+        "verified"
+      ]
+    },
+    {
+      "run_id": "94ec9dc6-382d-432b-aaf9-4bb1b5a785d5",
+      "terminal": "verified",
+      "decisions_matched": 8,
+      "reviews": [
+        "revise",
+        "verified"
+      ]
+    },
+    {
+      "run_id": "da5f8894-07c9-4aab-b691-8de1e36b94e9",
+      "terminal": "verified",
+      "decisions_matched": 8,
+      "reviews": [
+        "revise",
+        "verified"
+      ]
+    }
+  ],
+  "delivery": {
+    "method": "Local SQLite and immutable checkpoint comparison only",
+    "review_version": 1,
+    "hash_matches": true,
+    "one_matching_ledger_row": true,
+    "provider_identifier_matched": true,
+    "status": "accepted",
+    "approved_at": "2026-12-20T04:42:28.342168+00:00",
+    "reserved_at": "2026-12-20T04:42:28.358511+00:00",
+    "started_at": "2026-12-20T04:42:28.364409+00:00",
+    "accepted_recorded_at": "2026-12-20T04:42:29.775230+00:00",
+    "personal_receipt_recorded_at": "2026-12-20T06:38:58.031191+00:00",
+    "mailbox_read": false
+  },
+  "recomputed": {
+    "heldout-rules": {
+      "n": 22,
+      "accuracy": 0.9091,
+      "macro_f1": 0.9084,
+      "workflow_ms": 910,
+      "terminal": {
+        "verified": 5,
+        "no_eligible": 17
+      },
+      "attempts": 0,
+      "retries": 0
+    },
+    "heldout-hybrid": {
+      "n": 22,
+      "accuracy": 0.9091,
+      "macro_f1": 0.9084,
+      "workflow_ms": 25255,
+      "terminal": {
+        "verified": 4,
+        "no_eligible": 13,
+        "blocked": 5
+      },
+      "attempts": 34,
+      "retries": 8
+    },
+    "development-rules": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "workflow_ms": 292,
+      "terminal": {
+        "verified": 2,
+        "no_eligible": 7,
+        "blocked": 1
+      },
+      "attempts": 0,
+      "retries": 0
+    },
+    "development-hybrid": {
+      "n": 10,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "workflow_ms": 13032,
+      "terminal": {
+        "verified": 2,
+        "no_eligible": 5,
+        "blocked": 3
+      },
+      "attempts": 16,
+      "retries": 5
+    }
+  },
+  "original_sha256": {
+    "Multi Agent Assigment.pdf": "41e3cd9db4c29bbb94c5bc7dc3524d17f8f0a7325b8d14ae4d99e67caa147464",
+    "synthetic_clinical_abstracts.json": "01d69e16bbb6fc0bd6ef25e5491c94739eacc55b1dc6cdca9ca8d6818b7310e5"
+  }
+}

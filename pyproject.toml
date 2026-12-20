@@ -1,0 +1,46 @@
+[project]
+name = "medlynx"
+version = "0.3.0"
+description = "Clinical Evidence Intelligence — screening prototype"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "defusedxml>=0.7,<1",
+  "filelock>=4.7,<5",
+  "google-auth>=2.30,<3",
+  "google-auth-oauthlib>=1.2,<2",
+  "httpx>=0.28,<1",
+  "langgraph>=1,<2",
+  "langgraph-checkpoint-sqlite>=3,<4",
+  "pydantic>=2.10,<3",
+  "qdrant-client>=1.14,<2",
+  "requests>=2.32,<3",
+  "sentence-transformers>=5,<6",
+  "streamlit>=1.68,<2",
+  "torch>=2.6,<3",
+]
+
+[project.scripts]
+medlynx = "medlynx.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.10,<0.14"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1"]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'win32' or sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = ["model: uses the downloaded local embedding model", "live: calls PubMed over the network"]
+
+[tool.ruff]
+line-length = 100

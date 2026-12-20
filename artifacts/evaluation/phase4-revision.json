@@ -1,0 +1,98 @@
+{
+  "mode": "rules",
+  "run_id": "0d862e52-6c23-4c9c-8a0e-aa188d52238a",
+  "terminal": "verified",
+  "timeline": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "summarize",
+    "critic",
+    "summarize",
+    "critic"
+  ],
+  "model_calls": [],
+  "duration_ms": 8208,
+  "verified_readback": true,
+  "decisions": {
+    "SYN007": "Exclude",
+    "SYN002": "Include",
+    "SYN001": "Include",
+    "SYN004": "Exclude",
+    "SYN003": "Needs Review",
+    "SYN006": "Exclude",
+    "SYN008": "Include",
+    "SYN005": "Exclude"
+  },
+  "history": [
+    {
+      "revision": 0,
+      "synthesis": "Findings were mixed. The observed event proportions went in opposite directions across trials. [SYN001] Events with metformin: 21/120 versus 20/120 with placebo. [SYN002] Events with metformin: 24/160 versus 16/160 with placebo. [SYN008] Events with metformin: 6/80 versus 7/80 with placebo. The cited abstracts report no confidence intervals or p-values. This summary does not establish benefit or harm. [BOGUS] Benefit is proven.",
+      "first_row": {
+        "metformin_events": 21,
+        "metformin_n": 120,
+        "comparator_events": 20,
+        "comparator_n": 120
+      },
+      "review": {
+        "status": "revise",
+        "findings": [
+          {
+            "issue_id": "COUNTS-1",
+            "severity": "major",
+            "affected": "SYN001",
+            "source_id": "SYN001",
+            "explanation": "Arm sizes or event counts lack labeled source support.",
+            "correction": "Reconstruct the affected row from the cited record.",
+            "repairable": true
+          },
+          {
+            "issue_id": "CITATION-2",
+            "severity": "major",
+            "affected": "synthesis",
+            "source_id": null,
+            "explanation": "Unknown or ineligible citation [BOGUS].",
+            "correction": "Remove the unsupported attribution.",
+            "repairable": true
+          },
+          {
+            "issue_id": "CLINICAL-3",
+            "severity": "major",
+            "affected": "synthesis",
+            "source_id": null,
+            "explanation": "Unsupported claim, attribution, statistics or missing context.",
+            "correction": "Render only independently grounded claims.",
+            "repairable": true
+          }
+        ],
+        "blocking": [
+          "COUNTS-1",
+          "CITATION-2",
+          "CLINICAL-3"
+        ]
+      }
+    },
+    {
+      "revision": 1,
+      "synthesis": "Findings were mixed. The observed event proportions went in opposite directions across trials. [SYN001] Events with metformin: 12/120 versus 20/120 with placebo. [SYN002] Events with metformin: 24/160 versus 16/160 with placebo. [SYN008] Events with metformin: 6/80 versus 7/80 with placebo. The cited abstracts report no confidence intervals or p-values. This summary does not establish benefit or harm.",
+      "first_row": {
+        "metformin_events": 12,
+        "metformin_n": 120,
+        "comparator_events": 20,
+        "comparator_n": 120
+      },
+      "review": {
+        "status": "verified",
+        "findings": [],
+        "blocking": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "run_id": "a0b2f8f5-0420-4c2d-b0f5-5fe72229e2f8",
+  "mode": "hybrid",
+  "terminal": "verified",
+  "duration_ms": 19747,
+  "timeline": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "summarize",
+    "critic"
+  ],
+  "model_calls": [
+    {
+      "record_id": "SYN007",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 1084,
+      "outcome": "accepted",
+      "input_tokens": 200,
+      "output_tokens": 20,
+      "reading": {
+        "design": "observational",
+        "total": 600
+      }
+    },
+    {
+      "record_id": "SYN002",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 1014,
+      "outcome": "accepted",
+      "input_tokens": 242,
+      "output_tokens": 20,
+      "reading": {
+        "design": "randomized",
+        "total": 320
+      }
+    },
+    {
+      "record_id": "SYN001",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 1019,
+      "outcome": "accepted",
+      "input_tokens": 251,
+      "output_tokens": 20,
+      "reading": {
+        "design": "randomized",
+        "total": 240
+      }
+    },
+    {
+      "record_id": "SYN004",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 771,
+      "outcome": "accepted",
+      "input_tokens": 207,
+      "output_tokens": 20,
+      "reading": {
+        "design": "randomized",
+        "total": 180
+      }
+    },
+    {
+      "record_id": "SYN003",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 789,
+      "outcome": "accepted",
+      "input_tokens": 207,
+      "output_tokens": 17,
+      "reading": {
+        "design": "randomized",
+        "total": null
+      }
+    },
+    {
+      "record_id": "SYN006",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 746,
+      "outcome": "accepted",
+      "input_tokens": 191,
+      "output_tokens": 19,
+      "reading": {
+        "design": "randomized",
+        "total": 50
+      }
+    },
+    {
+      "record_id": "SYN008",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 770,
+      "outcome": "accepted",
+      "input_tokens": 195,
+      "output_tokens": 20,
+      "reading": {
+        "design": "randomized",
+        "total": 160
+      }
+    },
+    {
+      "record_id": "SYN005",
+      "task": "screen",
+      "attempt": 1,
+      "milliseconds": 680,
+      "outcome": "accepted",
+      "input_tokens": 186,
+      "output_tokens": 18,
+      "reading": {
+        "design": "animal",
+        "total": 80
+      }
+    },
+    {
+      "record_id": "SYN001",
+      "task": "review",
+      "attempt": 1,
+      "milliseconds": 1251,
+      "outcome": "accepted",
+      "input_tokens": 243,
+      "output_tokens": 32,
+      "reading": {
+        "metformin_events": 12,
+        "comparator_events": 20,
+        "role": "compared"
+      }
+    },
+    {
+      "record_id": "SYN002",
+      "task": "review",
+      "attempt": 1,
+      "milliseconds": 1300,
+      "outcome": "accepted",
+      "input_tokens": 234,
+      "output_tokens": 33,
+      "reading": {
+        "metformin_events": 24,
+        "comparator_events": 16,
+        "role": "compared"
+      }
+    },
+    {
+      "record_id": "SYN008",
+      "task": "review",
+      "attempt": 1,
+      "milliseconds": 1041,
+      "outcome": "accepted",
+      "input_tokens": 187,
+      "output_tokens": 31,
+      "reading": {
+        "metformin_events": 6,
+        "comparator_events": 7,
+        "role": "compared"
+      }
+    }
+  ],
+  "model": {
+    "model": "qwen2.5:3b",
+    "size": 2081779875,
+    "size_vram": 2081779875,
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "context_length": 2048
+  },
+  "available_ram_mib": [
+    2786,
+    2788
+  ],
+  "verified_readback": true,
+  "decisions": {
+    "SYN007": "Exclude",
+    "SYN002": "Include",
+    "SYN001": "Include",
+    "SYN004": "Exclude",
+    "SYN003": "Needs Review",
+    "SYN006": "Exclude",
+    "SYN008": "Include",
+    "SYN005": "Exclude"
+  },
+  "blocking": [
+    []
+  ]
+}

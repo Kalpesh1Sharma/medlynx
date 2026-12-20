@@ -1,0 +1,223 @@
+{
+  "run_id": "606a016a-5400-4c87-b9fc-4024c068d925",
+  "mode": "rules",
+  "source": "synthetic",
+  "status": "draft",
+  "steps": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "summarize"
+  ],
+  "duration_ms": 15315,
+  "question": "What do the eligible synthetic trials report about metformin and cardiovascular outcomes?",
+  "read_back_verified": true,
+  "retrieval": {
+    "source": "synthetic",
+    "query": "cardiovascular outcomes with metformin in adults with type 2 diabetes",
+    "retrieved_at": "2026-12-19T16:03:26.739914Z",
+    "status": "ok",
+    "total_matches": 8,
+    "limit": 8,
+    "order": "cosine desc, record_id asc",
+    "warnings": [],
+    "retries": 0,
+    "translated_query": null,
+    "index_version": "60f614dc8cb770586b5e899abff0431e48aac08541e7bba376e44055b7a5936e"
+  },
+  "decisions": [
+    {
+      "record_id": "SYN007",
+      "design": "Observational",
+      "verdict": "Exclude",
+      "failed": [
+        "randomized: Non-randomized design (False)"
+      ],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN002",
+      "design": "Randomized",
+      "verdict": "Include",
+      "failed": [],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN001",
+      "design": "Randomized",
+      "verdict": "Include",
+      "failed": [],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN004",
+      "design": "Randomized",
+      "verdict": "Exclude",
+      "failed": [
+        "year: Published before 2015 (2014)"
+      ],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN003",
+      "design": "Randomized",
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN006",
+      "design": "Randomized",
+      "verdict": "Exclude",
+      "failed": [
+        "sample_size: Reported total must exceed 50 (50)"
+      ],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN008",
+      "design": "Randomized",
+      "verdict": "Include",
+      "failed": [],
+      "missing": [],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "SYN005",
+      "design": "Randomized",
+      "verdict": "Exclude",
+      "failed": [
+        "human: Animal or non-human study (False)"
+      ],
+      "missing": [
+        "adult",
+        "type2",
+        "metformin"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    }
+  ],
+  "records": [
+    {
+      "record_id": "SYN007",
+      "publication_year": 2024,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN002",
+      "publication_year": 2022,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN001",
+      "publication_year": 2019,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN004",
+      "publication_year": 2014,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN003",
+      "publication_year": 2021,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN006",
+      "publication_year": 2023,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN008",
+      "publication_year": 2020,
+      "publication_date": null,
+      "url": null
+    },
+    {
+      "record_id": "SYN005",
+      "publication_year": 2020,
+      "publication_date": null,
+      "url": null
+    }
+  ],
+  "synthesis": "Findings were mixed. The observed event proportions went in opposite directions across trials. [SYN001] Events with metformin: 12/120 versus 20/120 with placebo. [SYN002] Events with metformin: 24/160 versus 16/160 with placebo. [SYN008] Events with metformin: 6/80 versus 7/80 with placebo. The cited abstracts report no confidence intervals or p-values. This summary does not establish benefit or harm.",
+  "evidence": [
+    {
+      "citation": "SYN001",
+      "year": 2019,
+      "comparator": "placebo",
+      "total": 240,
+      "duration": "18 months",
+      "counts": {
+        "metformin_events": 12,
+        "metformin_n": 120,
+        "comparator_events": 20,
+        "comparator_n": 120
+      }
+    },
+    {
+      "citation": "SYN002",
+      "year": 2022,
+      "comparator": "placebo",
+      "total": 320,
+      "duration": "18 months",
+      "counts": {
+        "metformin_events": 24,
+        "metformin_n": 160,
+        "comparator_events": 16,
+        "comparator_n": 160
+      }
+    },
+    {
+      "citation": "SYN008",
+      "year": 2020,
+      "comparator": "placebo",
+      "total": 160,
+      "duration": "12 months",
+      "counts": {
+        "metformin_events": 6,
+        "metformin_n": 80,
+        "comparator_events": 7,
+        "comparator_n": 80
+      }
+    }
+  ]
+}

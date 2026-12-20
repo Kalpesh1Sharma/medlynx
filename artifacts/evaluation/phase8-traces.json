@@ -1,0 +1,197 @@
+[
+  {
+    "trace_id": "869c359e-5406-43ca-a028-bce306e94534",
+    "verified_by": "AWS US v2 GET only",
+    "checked_at": "2026-12-20T07:52:13.276079+00:00",
+    "spans": [
+      {
+        "operation": "Medlynx evaluation",
+        "parent": null,
+        "offset_ms": 0.0,
+        "duration_ms": 8841,
+        "findings": 0,
+        "error": null
+      },
+      {
+        "operation": "Validate",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 28.795,
+        "duration_ms": 0.31,
+        "error": null
+      },
+      {
+        "operation": "Search Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 32.797,
+        "duration_ms": 40.81,
+        "error": null
+      },
+      {
+        "operation": "MiniLM and Qdrant",
+        "parent": "Search Agent",
+        "offset_ms": 32.797,
+        "duration_ms": 40.74,
+        "error": null
+      },
+      {
+        "operation": "Eligibility Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 76.056,
+        "duration_ms": 5870.2,
+        "error": null
+      },
+      {
+        "operation": "Ollama chat",
+        "parent": "Eligibility Agent",
+        "offset_ms": 148.896,
+        "attempt": 1,
+        "duration_ms": 5792.17,
+        "input_tokens": 183,
+        "output_tokens": 19,
+        "error": null
+      },
+      {
+        "operation": "Eligibility Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 5950.174,
+        "duration_ms": 548.51,
+        "error": null
+      },
+      {
+        "operation": "Ollama chat",
+        "parent": "Eligibility Agent",
+        "offset_ms": 5950.696,
+        "attempt": 1,
+        "duration_ms": 547.37,
+        "input_tokens": 183,
+        "output_tokens": 19,
+        "error": null
+      },
+      {
+        "operation": "Summarizer Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 6517.008,
+        "duration_ms": 3.24,
+        "error": null
+      },
+      {
+        "operation": "Critic Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 6524.375,
+        "duration_ms": 2307.61,
+        "findings": 0,
+        "error": null
+      },
+      {
+        "operation": "Ollama chat",
+        "parent": "Critic Agent",
+        "offset_ms": 6528.712,
+        "attempt": 1,
+        "duration_ms": 1524.43,
+        "input_tokens": 175,
+        "output_tokens": 30,
+        "error": null
+      },
+      {
+        "operation": "Ollama chat",
+        "parent": "Critic Agent",
+        "offset_ms": 8054.334,
+        "attempt": 1,
+        "duration_ms": 763.8,
+        "input_tokens": 175,
+        "output_tokens": 31,
+        "error": null
+      }
+    ],
+    "terminal": "verified",
+    "approval": "not_requested",
+    "delivery": "not_attempted",
+    "retries": 0,
+    "revisions": 0
+  },
+  {
+    "trace_id": "e30f3c43-f32d-4ff7-a584-147c415a8b2e",
+    "verified_by": "AWS US v2 GET only",
+    "checked_at": "2026-12-20T07:52:17.393584+00:00",
+    "spans": [
+      {
+        "operation": "Medlynx evaluation",
+        "parent": null,
+        "offset_ms": 0.0,
+        "duration_ms": 71,
+        "findings": 1,
+        "error": null
+      },
+      {
+        "operation": "Validate",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 21.97,
+        "duration_ms": 0.03,
+        "error": null
+      },
+      {
+        "operation": "Search Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 24.597,
+        "duration_ms": 20.55,
+        "error": null
+      },
+      {
+        "operation": "MiniLM and Qdrant",
+        "parent": "Search Agent",
+        "offset_ms": 24.597,
+        "duration_ms": 20.5,
+        "error": null
+      },
+      {
+        "operation": "Eligibility Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 47.167,
+        "duration_ms": 0.52,
+        "error": null
+      },
+      {
+        "operation": "Eligibility Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 50.572,
+        "duration_ms": 0.77,
+        "error": null
+      },
+      {
+        "operation": "Summarizer Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 54.077,
+        "duration_ms": 0.39,
+        "error": null
+      },
+      {
+        "operation": "Critic Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 57.077,
+        "duration_ms": 1.59,
+        "findings": 1,
+        "error": "controlled_draft_rejected"
+      },
+      {
+        "operation": "Summarizer Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 61.077,
+        "duration_ms": 0.4,
+        "error": null
+      },
+      {
+        "operation": "Critic Agent",
+        "parent": "Medlynx evaluation",
+        "offset_ms": 63.077,
+        "duration_ms": 1.32,
+        "findings": 0,
+        "error": null
+      }
+    ],
+    "terminal": "verified",
+    "approval": "not_requested",
+    "delivery": "not_attempted",
+    "retries": 0,
+    "revisions": 1
+  }
+]

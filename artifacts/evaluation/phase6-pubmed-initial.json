@@ -1,0 +1,629 @@
+{
+  "timestamp": "2026-12-20T04:53:41.537376+00:00",
+  "git_base": "9d528a8",
+  "source_sha256": "31a4094025a75bd6d6272d7f0d81519714c33202b4e686f12ddcecad24370efb",
+  "dataset": "live-pubmed",
+  "version": null,
+  "mode": "hybrid",
+  "model": {
+    "tag": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "temperature": 0,
+    "seed": 42,
+    "context": 2048,
+    "max_tokens": 96,
+    "attempt_limit": 2
+  },
+  "revision_budget": 2,
+  "run_id": "606c8a53-9606-4afb-bcb6-c3c6e4ed5304",
+  "terminal": "blocked",
+  "ms": 11117,
+  "retrieval_ms": 2760.6,
+  "inference_ms": 8210,
+  "calls": 1,
+  "retries": 0,
+  "outcomes": [
+    "accepted"
+  ],
+  "findings": [
+    [
+      "ELIGIBILITY-1",
+      "ELIGIBILITY-2",
+      "ELIGIBILITY-3",
+      "ELIGIBILITY-4"
+    ]
+  ],
+  "question": "Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type 2 diabetes?",
+  "requested": 5,
+  "query": "(metformin[tiab] AND cardiovascular[tiab] AND type 2 diabetes[tiab] AND randomized controlled trial[pt]) AND (\"2021/12/20\"[dp] : \"2026/12/20\"[dp])",
+  "retrieved_at": "2026-12-20T04:53:44.336382Z",
+  "total_matches": 51,
+  "status": "ok",
+  "warnings": [],
+  "retrieval_retries": 0,
+  "records": [
+    {
+      "pmid": "38763510",
+      "title": "Efficacy and Safety of Metformin and Atorvastatin Combination Therapy vs. Monotherapy with Either Drug in Type 2 Diabetes Mellitus and Dyslipidemia Patients (ATOMIC): Double-Blinded Randomized Controlled Trial.",
+      "publication_date": "2024 Jul",
+      "publication_year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38763510/",
+      "abstract_bytes": 2079,
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "cardiovascular"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 1,
+      "witnesses": [
+        {
+          "field": "year",
+          "value": 2024,
+          "source": "publication_year",
+          "offset": null
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "publication_types",
+          "offset": null
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 353
+        },
+        {
+          "field": "adult",
+          "value": true,
+          "source": "abstract",
+          "offset": 353
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 353
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 603
+        },
+        {
+          "field": "sample_size",
+          "value": 185,
+          "source": "abstract",
+          "offset": 603
+        },
+        {
+          "field": "metformin",
+          "value": true,
+          "source": "abstract",
+          "offset": 603
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 1121
+        },
+        {
+          "field": "metformin",
+          "value": true,
+          "source": "abstract",
+          "offset": 1290
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 1473
+        },
+        {
+          "field": "metformin",
+          "value": true,
+          "source": "abstract",
+          "offset": 1473
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 1666
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 1666
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 1883
+        }
+      ]
+    },
+    {
+      "pmid": "36129997",
+      "title": "Glycemia Reduction in Type 2 Diabetes - Microvascular and Cardiovascular Outcomes.",
+      "publication_date": "2022 Sep 22",
+      "publication_year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36129997/",
+      "abstract_bytes": 2870,
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [
+        "adult",
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [
+        "Unverified local design or enrollment reading"
+      ],
+      "model_attempts": 0,
+      "witnesses": [
+        {
+          "field": "year",
+          "value": 2022,
+          "source": "publication_year",
+          "offset": null
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "publication_types",
+          "offset": null
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 233
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 469
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 595
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 2452
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 2622
+        },
+        {
+          "field": "metformin",
+          "value": false,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "metformin",
+          "value": false,
+          "source": "abstract",
+          "offset": 469
+        }
+      ]
+    },
+    {
+      "pmid": "36152639",
+      "title": "Effects of tirzepatide versus insulin glargine on kidney outcomes in type 2 diabetes in the SURPASS-4 trial: post-hoc analysis of an open-label, randomised, phase 3 trial.",
+      "publication_date": "2022 Nov",
+      "publication_year": 2022,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36152639/",
+      "abstract_bytes": 3433,
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [
+        "cardiovascular"
+      ],
+      "conflicts": [],
+      "issues": [
+        "Unverified local design or enrollment reading"
+      ],
+      "model_attempts": 0,
+      "witnesses": [
+        {
+          "field": "year",
+          "value": 2022,
+          "source": "publication_year",
+          "offset": null
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "publication_types",
+          "offset": null
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 309
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 309
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 443
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 654
+        },
+        {
+          "field": "adult",
+          "value": true,
+          "source": "abstract",
+          "offset": 654
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 654
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 1782
+        },
+        {
+          "field": "sample_size",
+          "value": 2002,
+          "source": "abstract",
+          "offset": 1782
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 3139
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 3139
+        },
+        {
+          "field": "metformin",
+          "value": false,
+          "source": "abstract",
+          "offset": 654
+        },
+        {
+          "field": "metformin",
+          "value": false,
+          "source": "abstract",
+          "offset": 966
+        }
+      ]
+    },
+    {
+      "pmid": "42815506",
+      "title": "Cardiovascular safety of orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4): a phase 3, event-driven, randomised, open-label, non-inferiority, active comparator trial.",
+      "publication_date": "2026 Oct 17",
+      "publication_year": 2026,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42815506/",
+      "abstract_bytes": 3969,
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [
+        "Unverified local design or enrollment reading"
+      ],
+      "model_attempts": 0,
+      "witnesses": [
+        {
+          "field": "year",
+          "value": 2026,
+          "source": "publication_year",
+          "offset": null
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "publication_types",
+          "offset": null
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 244
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 244
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 492
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 670
+        },
+        {
+          "field": "adult",
+          "value": true,
+          "source": "abstract",
+          "offset": 670
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 670
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 670
+        },
+        {
+          "field": "metformin",
+          "value": true,
+          "source": "abstract",
+          "offset": 670
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 1233
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 1969
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 2387
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 3254
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 3254
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 3724
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 3724
+        }
+      ]
+    },
+    {
+      "pmid": "38344820",
+      "title": "Cardiovascular Outcomes in GRADE (Glycemia Reduction Approaches in Type 2 Diabetes: A Comparative Effectiveness Study).",
+      "publication_date": "2024 Mar 26",
+      "publication_year": 2024,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38344820/",
+      "abstract_bytes": 2710,
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "metformin"
+      ],
+      "conflicts": [],
+      "issues": [
+        "Unverified local design or enrollment reading"
+      ],
+      "model_attempts": 0,
+      "witnesses": [
+        {
+          "field": "year",
+          "value": 2024,
+          "source": "publication_year",
+          "offset": null
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "publication_types",
+          "offset": null
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 0
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 113
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 113
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 261
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 261
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 542
+        },
+        {
+          "field": "sample_size",
+          "value": 5047,
+          "source": "abstract",
+          "offset": 542
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 817
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 1216
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 1385
+        },
+        {
+          "field": "randomized",
+          "value": true,
+          "source": "abstract",
+          "offset": 1495
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 1495
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 2053
+        },
+        {
+          "field": "human",
+          "value": true,
+          "source": "abstract",
+          "offset": 2286
+        },
+        {
+          "field": "adult",
+          "value": true,
+          "source": "abstract",
+          "offset": 2286
+        },
+        {
+          "field": "type2",
+          "value": true,
+          "source": "abstract",
+          "offset": 2286
+        },
+        {
+          "field": "cardiovascular",
+          "value": true,
+          "source": "abstract",
+          "offset": 2286
+        }
+      ]
+    }
+  ]
+}

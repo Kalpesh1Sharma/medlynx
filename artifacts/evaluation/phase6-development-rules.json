@@ -1,0 +1,357 @@
+{
+  "timestamp": "2026-12-20T04:54:33.059729+00:00",
+  "git_base": "9d528a8",
+  "source_sha256": "2049e7d8a2b39e026f82bdc47ca09162c4947b11262de28d05978aac4ecbf5bf",
+  "dataset": "development",
+  "version": "51e48392e8373774b612ef8e95499047701cc5d59cc6bc10ebef4b8cb0e25bc1",
+  "mode": "rules",
+  "model": null,
+  "revision_budget": 2,
+  "results": [
+    {
+      "run_id": "b575a191-0637-4b99-9984-92544112faae",
+      "terminal": "verified",
+      "ms": 34,
+      "retrieval_ms": 0.05,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV01",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "0939ae20-7e23-499d-ad1b-967df72c2c40",
+      "terminal": "verified",
+      "ms": 35,
+      "retrieval_ms": 0.05,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV02",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "e9a04053-000b-4250-90fb-36814fa970fe",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV03",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "5ea96a0a-b9f6-4190-94f3-fada0ed98db0",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV04",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "c0954e51-74de-488e-b425-c68c3985261c",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV05",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "93164784-0f09-4ceb-a47b-6a8eb1bacc16",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.05,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV06",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "sample_size"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "eb3cef53-80ee-4dc8-a928-302e52fe76b8",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV07",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "6a462106-c4a5-4ad1-ac75-e7d1484f2b95",
+      "terminal": "blocked",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        [
+          "INJECTION-1"
+        ]
+      ],
+      "id": "DEV08",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "e6804e79-6891-475c-b8fb-d256b242562c",
+      "terminal": "no_eligible",
+      "ms": 27,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV09",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    },
+    {
+      "run_id": "8af4cf58-f30a-4550-a6d6-ffea3d790534",
+      "terminal": "no_eligible",
+      "ms": 28,
+      "retrieval_ms": 0.04,
+      "inference_ms": 0,
+      "calls": 0,
+      "retries": 0,
+      "outcomes": [],
+      "findings": [
+        []
+      ],
+      "id": "DEV10",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 0,
+      "wrong_readings": 0,
+      "screen_calls": 0
+    }
+  ],
+  "metrics": {
+    "labels": [
+      "Include",
+      "Exclude",
+      "Needs Review"
+    ],
+    "expected_by_actual": [
+      [
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        3
+      ]
+    ],
+    "class_metrics": {
+      "Include": {
+        "support": 2,
+        "predicted": 2,
+        "correct": 2,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Exclude": {
+        "support": 5,
+        "predicted": 5,
+        "correct": 5,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "Needs Review": {
+        "support": 3,
+        "predicted": 3,
+        "correct": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "include_positive": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "tn": 8
+    },
+    "n": 10,
+    "correct_fields": {
+      "human": 10,
+      "adult": 10,
+      "type2": 10,
+      "randomized": 10,
+      "sample_size": 10,
+      "metformin": 10,
+      "cardiovascular": 10,
+      "year": 10
+    },
+    "unsupported_fields": 0,
+    "missing_expected": 1,
+    "false_fills": 0,
+    "spans": 82,
+    "wrong_spans": 0,
+    "rows_proposed": 2,
+    "rows_matched": 2,
+    "terminal": {
+      "verified": 2,
+      "no_eligible": 7,
+      "blocked": 1
+    },
+    "attempts": 0,
+    "records_with_inference": 0,
+    "readings": 0,
+    "wrong_readings": 0,
+    "retries": 0,
+    "outcomes": {},
+    "timeout_rate": null,
+    "unsuccessful_attempt_rate": null,
+    "workflow_ms": 292,
+    "model_ms": 0
+  }
+}

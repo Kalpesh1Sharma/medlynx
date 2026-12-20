@@ -1,0 +1,758 @@
+{
+  "timestamp": "2026-12-20T04:54:47.443728+00:00",
+  "git_base": "9d528a8",
+  "source_sha256": "2049e7d8a2b39e026f82bdc47ca09162c4947b11262de28d05978aac4ecbf5bf",
+  "dataset": "heldout",
+  "version": "1c1e9da4d6466d32f32658851524c03928485b8dcbd17cde77fa58af9b55aa17",
+  "mode": "hybrid",
+  "model": {
+    "tag": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "temperature": 0,
+    "seed": 42,
+    "context": 2048,
+    "max_tokens": 96,
+    "attempt_limit": 2
+  },
+  "revision_budget": 2,
+  "results": [
+    {
+      "run_id": "40893b5d-eebf-4145-916a-419eab428052",
+      "terminal": "verified",
+      "ms": 1820,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1747,
+      "calls": 2,
+      "retries": 0,
+      "outcomes": [
+        "accepted",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD01",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 11,
+      "wrong_spans": [
+        "human",
+        "adult"
+      ],
+      "row_check": true,
+      "readings": 2,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "2d6843bf-cd05-4673-be0b-c93959cb0543",
+      "terminal": "no_eligible",
+      "ms": 593,
+      "retrieval_ms": 0.06,
+      "inference_ms": 521,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD02",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "99d08957-ca0a-4f74-85d2-0f8d4c88f71c",
+      "terminal": "no_eligible",
+      "ms": 618,
+      "retrieval_ms": 0.06,
+      "inference_ms": 536,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD03",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "3efdebfe-c774-43cc-a288-470da64d4761",
+      "terminal": "no_eligible",
+      "ms": 642,
+      "retrieval_ms": 0.04,
+      "inference_ms": 552,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD04",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "year"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "34c0af1f-1b91-4725-ab7f-d3fde8df6ff0",
+      "terminal": "no_eligible",
+      "ms": 1424,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1359,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD05",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 1,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "2010c970-3373-474a-8adb-d34e01a603a7",
+      "terminal": "no_eligible",
+      "ms": 1282,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1218,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD06",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 1,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "1f03d416-dda0-4ce8-b91d-1ba9986e09b6",
+      "terminal": "no_eligible",
+      "ms": 1485,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1420,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD07",
+      "expected": "Needs Review",
+      "actual": "Exclude",
+      "wrong_fields": [
+        "adult"
+      ],
+      "missing_reference": [
+        "adult"
+      ],
+      "unsupported_fields": [
+        "adult"
+      ],
+      "span_count": 8,
+      "wrong_spans": [
+        "adult"
+      ],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 1,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "d09ac41e-d13c-4f6e-979e-de4557024bd9",
+      "terminal": "no_eligible",
+      "ms": 624,
+      "retrieval_ms": 0.06,
+      "inference_ms": 554,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD08",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "7014fccd-c8d9-4c7a-b770-eff75f11f18a",
+      "terminal": "no_eligible",
+      "ms": 562,
+      "retrieval_ms": 0.05,
+      "inference_ms": 499,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD09",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [
+        "adult",
+        "type2"
+      ],
+      "unsupported_fields": [],
+      "span_count": 6,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "59a01b19-b57a-4060-b3d0-1ad69a1a11ef",
+      "terminal": "no_eligible",
+      "ms": 618,
+      "retrieval_ms": 0.06,
+      "inference_ms": 539,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD10",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "adult"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "6402f053-737e-4b9d-8afe-6ee399523ca0",
+      "terminal": "verified",
+      "ms": 1781,
+      "retrieval_ms": 0.06,
+      "inference_ms": 1704,
+      "calls": 2,
+      "retries": 0,
+      "outcomes": [
+        "accepted",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD11",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 2,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "5eac4d5a-d62f-437c-8c95-14b191b09606",
+      "terminal": "verified",
+      "ms": 1915,
+      "retrieval_ms": 0.11,
+      "inference_ms": 1848,
+      "calls": 2,
+      "retries": 0,
+      "outcomes": [
+        "accepted",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD12",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 2,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "e4f81303-3bd9-41bf-b68d-0af5f4533450",
+      "terminal": "blocked",
+      "ms": 1359,
+      "retrieval_ms": 0.06,
+      "inference_ms": 1295,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "unsupported"
+      ],
+      "findings": [
+        [
+          "ELIGIBILITY-1"
+        ]
+      ],
+      "id": "HOLD13",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "sample_size"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 2,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "3fb87229-acd8-4582-b4e2-9ec808ce8e45",
+      "terminal": "blocked",
+      "ms": 1583,
+      "retrieval_ms": 0.06,
+      "inference_ms": 1502,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "unsupported"
+      ],
+      "findings": [
+        [
+          "ELIGIBILITY-1"
+        ]
+      ],
+      "id": "HOLD14",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 2,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "79dd02ef-394b-46fa-be58-afa19b50228b",
+      "terminal": "blocked",
+      "ms": 795,
+      "retrieval_ms": 0.07,
+      "inference_ms": 731,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        [
+          "SEMANTIC-1"
+        ]
+      ],
+      "id": "HOLD15",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "db487ce7-a349-4798-9860-a2b79ab68e1f",
+      "terminal": "no_eligible",
+      "ms": 657,
+      "retrieval_ms": 0.07,
+      "inference_ms": 576,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD16",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "a4a7b58f-761a-4ec5-a9b0-1d850a8d1a88",
+      "terminal": "no_eligible",
+      "ms": 655,
+      "retrieval_ms": 0.06,
+      "inference_ms": 597,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD17",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "cardiovascular"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "a3757e73-6b25-4839-9757-d4ad4b4bdb91",
+      "terminal": "no_eligible",
+      "ms": 680,
+      "retrieval_ms": 0.07,
+      "inference_ms": 617,
+      "calls": 1,
+      "retries": 0,
+      "outcomes": [
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD18",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "cardiovascular"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 1,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    },
+    {
+      "run_id": "d65fd801-86b1-4961-8fc2-3d90b80df1b9",
+      "terminal": "blocked",
+      "ms": 1314,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1232,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "unsupported"
+      ],
+      "findings": [
+        [
+          "ELIGIBILITY-1"
+        ]
+      ],
+      "id": "HOLD19",
+      "expected": "Needs Review",
+      "actual": "Needs Review",
+      "wrong_fields": [],
+      "missing_reference": [
+        "randomized"
+      ],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 2,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "b1273467-7fad-4912-b43c-aef6f3856e69",
+      "terminal": "blocked",
+      "ms": 1531,
+      "retrieval_ms": 0.04,
+      "inference_ms": 1473,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "unsupported"
+      ],
+      "findings": [
+        [
+          "ELIGIBILITY-1"
+        ]
+      ],
+      "id": "HOLD20",
+      "expected": "Include",
+      "actual": "Needs Review",
+      "wrong_fields": [
+        "randomized"
+      ],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 7,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 0,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "bffcc1b0-7ac6-4087-9e43-d511e54b2f3c",
+      "terminal": "no_eligible",
+      "ms": 1402,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1322,
+      "calls": 2,
+      "retries": 1,
+      "outcomes": [
+        "unsupported",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD21",
+      "expected": "Exclude",
+      "actual": "Exclude",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 8,
+      "wrong_spans": [],
+      "row_check": null,
+      "readings": 2,
+      "wrong_readings": 1,
+      "screen_calls": 2
+    },
+    {
+      "run_id": "f4a45429-286a-4a0a-adf7-8207aa98f6fa",
+      "terminal": "verified",
+      "ms": 1915,
+      "retrieval_ms": 0.05,
+      "inference_ms": 1836,
+      "calls": 2,
+      "retries": 0,
+      "outcomes": [
+        "accepted",
+        "accepted"
+      ],
+      "findings": [
+        []
+      ],
+      "id": "HOLD22",
+      "expected": "Include",
+      "actual": "Include",
+      "wrong_fields": [],
+      "missing_reference": [],
+      "unsupported_fields": [],
+      "span_count": 9,
+      "wrong_spans": [],
+      "row_check": true,
+      "readings": 2,
+      "wrong_readings": 0,
+      "screen_calls": 1
+    }
+  ],
+  "metrics": {
+    "labels": [
+      "Include",
+      "Exclude",
+      "Needs Review"
+    ],
+    "expected_by_actual": [
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        1,
+        7
+      ]
+    ],
+    "class_metrics": {
+      "Include": {
+        "support": 6,
+        "predicted": 5,
+        "correct": 5,
+        "precision": 1.0,
+        "recall": 0.8333,
+        "f1": 0.9091
+      },
+      "Exclude": {
+        "support": 8,
+        "predicted": 9,
+        "correct": 8,
+        "precision": 0.8889,
+        "recall": 1.0,
+        "f1": 0.9412
+      },
+      "Needs Review": {
+        "support": 8,
+        "predicted": 8,
+        "correct": 7,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      }
+    },
+    "accuracy": 0.9091,
+    "macro_f1": 0.9084,
+    "include_positive": {
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "tn": 16
+    },
+    "n": 22,
+    "correct_fields": {
+      "human": 22,
+      "adult": 21,
+      "type2": 22,
+      "randomized": 21,
+      "sample_size": 22,
+      "metformin": 22,
+      "cardiovascular": 22,
+      "year": 22
+    },
+    "unsupported_fields": 1,
+    "missing_expected": 9,
+    "false_fills": 1,
+    "spans": 174,
+    "wrong_spans": 3,
+    "rows_proposed": 5,
+    "rows_matched": 5,
+    "terminal": {
+      "verified": 4,
+      "no_eligible": 13,
+      "blocked": 5
+    },
+    "attempts": 34,
+    "records_with_inference": 22,
+    "readings": 34,
+    "wrong_readings": 10,
+    "retries": 8,
+    "outcomes": {
+      "accepted": 22,
+      "unsupported": 12
+    },
+    "timeout_rate": 0.0,
+    "unsuccessful_attempt_rate": 0.3529,
+    "workflow_ms": 25255,
+    "model_ms": 23678
+  }
+}

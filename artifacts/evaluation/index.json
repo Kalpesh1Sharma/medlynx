@@ -1,0 +1,23 @@
+{
+  "run_id": "23357190-0c67-4ec1-94a1-22bf87cd366c",
+  "operation": "medlynx.index",
+  "created": false,
+  "records": 8,
+  "version": "60f614dc8cb770586b5e899abff0431e48aac08541e7bba376e44055b7a5936e",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "dimension": 384,
+  "limit": 256,
+  "tokens": {
+    "SYN001": 111,
+    "SYN002": 104,
+    "SYN003": 86,
+    "SYN004": 77,
+    "SYN005": 60,
+    "SYN006": 58,
+    "SYN007": 73,
+    "SYN008": 66
+  },
+  "warnings": [],
+  "duration_ms": 9209
+}

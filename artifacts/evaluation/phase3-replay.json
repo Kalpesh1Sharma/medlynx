@@ -1,0 +1,79 @@
+{
+  "original_run": "1a5db86f-fb56-48e0-88ea-1ae2a54905e4",
+  "local_replay": "ae038342-680c-4e5e-932d-f5c7aaf3b6ab",
+  "source": "SQLite replay of previously retrieved PubMed results",
+  "changes": [
+    {
+      "record_id": "PMID:38763510",
+      "before": {
+        "verdict": "Needs Review",
+        "missing": [
+          "cardiovascular",
+          "sample_size"
+        ],
+        "failed": [],
+        "sample_size": []
+      },
+      "after": {
+        "verdict": "Needs Review",
+        "missing": [
+          "cardiovascular"
+        ],
+        "failed": [],
+        "sample_size": [
+          185
+        ]
+      }
+    },
+    {
+      "record_id": "PMID:36129997",
+      "before": {
+        "verdict": "Needs Review",
+        "missing": [
+          "human",
+          "adult",
+          "metformin",
+          "sample_size"
+        ],
+        "failed": [],
+        "sample_size": []
+      },
+      "after": {
+        "verdict": "Exclude",
+        "missing": [
+          "adult",
+          "sample_size"
+        ],
+        "failed": [
+          "metformin: Metformin is not a treatment comparison (False)"
+        ],
+        "sample_size": []
+      }
+    },
+    {
+      "record_id": "PMID:36152639",
+      "before": {
+        "verdict": "Needs Review",
+        "missing": [
+          "metformin",
+          "cardiovascular",
+          "sample_size"
+        ],
+        "failed": [],
+        "sample_size": []
+      },
+      "after": {
+        "verdict": "Exclude",
+        "missing": [
+          "cardiovascular"
+        ],
+        "failed": [
+          "metformin: Metformin is not a treatment comparison (False)"
+        ],
+        "sample_size": [
+          2002
+        ]
+      }
+    }
+  ]
+}

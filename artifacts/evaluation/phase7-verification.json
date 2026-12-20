@@ -1,0 +1,152 @@
+{
+  "phase6_base": "0eadbb6",
+  "full_suite": {
+    "passed": 263,
+    "preserved_phase6": 239,
+    "workstation": 22
+  },
+  "executions": [
+    {
+      "check": "Chrome rules",
+      "run_id": "7bbe0ccf-50ea-4071-9c7b-4898af3c55b2",
+      "terminal": "verified",
+      "source": "synthetic",
+      "mode": "rules",
+      "retrieval": "ok",
+      "matches": 8,
+      "counts": {
+        "Exclude": 4,
+        "Include": 3,
+        "Needs Review": 1
+      },
+      "eligible_rows": 3,
+      "rounds": [
+        "verified"
+      ],
+      "calls": 0,
+      "retries": 0,
+      "review": false
+    },
+    {
+      "check": "Chrome controlled revision",
+      "run_id": "2433ada0-9560-4003-8ed4-8b8af009cf7e",
+      "terminal": "verified",
+      "source": "synthetic",
+      "mode": "rules",
+      "retrieval": "ok",
+      "matches": 8,
+      "counts": {
+        "Exclude": 4,
+        "Include": 3,
+        "Needs Review": 1
+      },
+      "eligible_rows": 3,
+      "rounds": [
+        "revise",
+        "verified"
+      ],
+      "calls": 0,
+      "retries": 0,
+      "review": false
+    },
+    {
+      "check": "Chrome hybrid",
+      "run_id": "88940676-7655-4ae4-93fc-ae33fc3be617",
+      "terminal": "verified",
+      "source": "synthetic",
+      "mode": "hybrid",
+      "retrieval": "ok",
+      "matches": 8,
+      "counts": {
+        "Exclude": 4,
+        "Include": 3,
+        "Needs Review": 1
+      },
+      "eligible_rows": 3,
+      "rounds": [
+        "verified"
+      ],
+      "calls": 12,
+      "retries": 1,
+      "review": false
+    },
+    {
+      "check": "AppTest live PubMed",
+      "run_id": "b5e807fa-3ff5-47ff-bb26-38391f1c63bf",
+      "terminal": "no_eligible",
+      "source": "pubmed",
+      "mode": "rules",
+      "retrieval": "ok",
+      "matches": 51,
+      "counts": {
+        "Needs Review": 1,
+        "Exclude": 2
+      },
+      "eligible_rows": 0,
+      "rounds": [
+        "verified"
+      ],
+      "calls": 0,
+      "retries": 0,
+      "review": false
+    }
+  ],
+  "private_browser_captures": {
+    "critic.png": [
+      1440,
+      1230
+    ],
+    "evaluation.png": [
+      1440,
+      1230
+    ],
+    "evidence.png": [
+      1440,
+      1230
+    ],
+    "history.png": [
+      1440,
+      1230
+    ],
+    "hybrid.png": [
+      1440,
+      1140
+    ],
+    "mobile-results.png": [
+      390,
+      1200
+    ],
+    "mobile.png": [
+      390,
+      1090
+    ],
+    "needs-review.png": [
+      1440,
+      1140
+    ],
+    "observability.png": [
+      1440,
+      1230
+    ],
+    "pubmed.png": [
+      1440,
+      1230
+    ],
+    "research.png": [
+      1440,
+      1230
+    ],
+    "review.png": [
+      1440,
+      1230
+    ],
+    "screening.png": [
+      1440,
+      1230
+    ],
+    "timings.png": [
+      1440,
+      1140
+    ]
+  }
+}

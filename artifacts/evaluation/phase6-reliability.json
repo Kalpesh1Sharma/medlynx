@@ -1,0 +1,306 @@
+{
+  "timestamp": "2026-12-20T06:57:21.545188+00:00",
+  "git_base": "9d528a8",
+  "source_sha256": "b450b6024c0f013dc53dc7f01d3df6e71b47f6ea70fb3a731c8cb5c571bd5e48",
+  "dataset": "regression",
+  "version": "v1",
+  "mode": "pytest",
+  "model": null,
+  "revision_budget": 2,
+  "totals": {
+    "passed": 239
+  },
+  "tests": {
+    "tests.test_approval.test_approval_and_replay": {
+      "passed": 1
+    },
+    "tests.test_approval.test_restart_and_reject_in_new_interpreter": {
+      "passed": 1
+    },
+    "tests.test_approval.test_no_implicit_decision": {
+      "passed": 6
+    },
+    "tests.test_approval.test_prompt_exact_confirmation": {
+      "passed": 1
+    },
+    "tests.test_approval.test_mutations_after_approval": {
+      "passed": 7
+    },
+    "tests.test_approval.test_changed_self_address": {
+      "passed": 1
+    },
+    "tests.test_approval.test_human_changes_recheck_budget_and_scope": {
+      "passed": 1
+    },
+    "tests.test_approval.test_unverified_and_injection": {
+      "passed": 1
+    },
+    "tests.test_approval.test_concurrent_approval": {
+      "passed": 1
+    },
+    "tests.test_approval.test_parallel_reservation": {
+      "passed": 1
+    },
+    "tests.test_approval.test_process_loss_never_resends": {
+      "passed": 2
+    },
+    "tests.test_approval.test_wrong_decision_version": {
+      "passed": 1
+    },
+    "tests.test_approval.test_scope_discards_previous_snapshot_on_missing_evidence": {
+      "passed": 2
+    },
+    "tests.test_critic.test_row_defects": {
+      "passed": 10
+    },
+    "tests.test_critic.test_numbers_match_source_not_just_arithmetic": {
+      "passed": 4
+    },
+    "tests.test_critic.test_prose_defects": {
+      "passed": 8
+    },
+    "tests.test_critic.test_missing_context_and_misattribution": {
+      "passed": 1
+    },
+    "tests.test_critic.test_conflicting_event_witnesses_never_verify": {
+      "passed": 1
+    },
+    "tests.test_critic.test_invalid_budget_stops_before_retrieval": {
+      "passed": 3
+    },
+    "tests.test_critic.test_eligibility_and_provenance_defects_are_not_draft_repairs": {
+      "passed": 1
+    },
+    "tests.test_critic.test_injection_blocks_workflow": {
+      "passed": 1
+    },
+    "tests.test_critic.test_bounded_repair_and_restart": {
+      "passed": 3
+    },
+    "tests.test_critic.test_review_failure_closed": {
+      "passed": 2
+    },
+    "tests.test_critic.test_partial_and_warnings": {
+      "passed": 1
+    },
+    "tests.test_critic.test_model_cannot_overrule_source": {
+      "passed": 1
+    },
+    "tests.test_gmail.test_desktop_consent_only_send": {
+      "passed": 1
+    },
+    "tests.test_gmail.test_reject_invalid_oauth": {
+      "passed": 4
+    },
+    "tests.test_gmail.test_injection": {
+      "passed": 7
+    },
+    "tests.test_gmail.test_gmail_single_attempt_and_exact_mime": {
+      "passed": 9
+    },
+    "tests.test_gmail.test_missing_credentials_no_post": {
+      "passed": 1
+    },
+    "tests.test_gmail.test_git_exclusions": {
+      "passed": 1
+    },
+    "tests.test_gmail.test_revoked_refresh_does_not_send": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_reference_integrity": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_protected_files": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_undefined_precision_and_recall": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_index_still_requires_year": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_correlated_negations": {
+      "passed": 3
+    },
+    "tests.test_phase6.test_critic_challenges": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_background_is_not_randomized_intervention": {
+      "passed": 2
+    },
+    "tests.test_phase6.test_timeout_budget_and_long_public_input": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_inspect_actual_outbound_bytes_and_readback": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_original_corpus_ids_never_export": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_export_requires_credential": {
+      "passed": 1
+    },
+    "tests.test_phase6.test_no_unapproved_or_raw_state_exports": {
+      "passed": 5
+    },
+    "tests.test_phase6.test_failing_export_never_changes_state": {
+      "passed": 5
+    },
+    "tests.test_pubmed.test_preserve_order_metadata_and_missing_abstract": {
+      "passed": 1
+    },
+    "tests.test_pubmed.test_no_matches": {
+      "passed": 1
+    },
+    "tests.test_pubmed.test_retry_transient": {
+      "passed": 3
+    },
+    "tests.test_pubmed.test_retry_exhaustion": {
+      "passed": 1
+    },
+    "tests.test_pubmed.test_permanent_or_deferred": {
+      "passed": 5
+    },
+    "tests.test_pubmed.test_missing_and_duplicate_records": {
+      "passed": 1
+    },
+    "tests.test_pubmed.test_bad_fetch": {
+      "passed": 5
+    },
+    "tests.test_pubmed.test_recent_and_limits": {
+      "passed": 1
+    },
+    "tests.test_pubmed.test_real_pubmed": {
+      "passed": 1
+    },
+    "tests.test_screening.test_assessment_oracle_and_cited_draft": {
+      "passed": 1
+    },
+    "tests.test_screening.test_boundaries": {
+      "passed": 7
+    },
+    "tests.test_screening.test_negation": {
+      "passed": 4
+    },
+    "tests.test_screening.test_scope": {
+      "passed": 8
+    },
+    "tests.test_screening.test_conflict_and_precedence": {
+      "passed": 1
+    },
+    "tests.test_screening.test_no_inference_from_arms_or_outcome": {
+      "passed": 1
+    },
+    "tests.test_screening.test_animal_adjective_and_subgroup_sizes": {
+      "passed": 1
+    },
+    "tests.test_screening.test_per_arm_is_never_a_total": {
+      "passed": 2
+    },
+    "tests.test_screening.test_independent_arm_and_duration": {
+      "passed": 1
+    },
+    "tests.test_screening.test_written_enrollment": {
+      "passed": 4
+    },
+    "tests.test_screening.test_background_drug_requires_separate_comparison_evidence": {
+      "passed": 1
+    },
+    "tests.test_screening.test_no_abstract_and_date": {
+      "passed": 1
+    },
+    "tests.test_screening.test_untrusted_instruction": {
+      "passed": 1
+    },
+    "tests.test_screening.test_unverified_extraction": {
+      "passed": 6
+    },
+    "tests.test_screening.test_correction_and_skip": {
+      "passed": 1
+    },
+    "tests.test_screening.test_local_provider_error": {
+      "passed": 2
+    },
+    "tests.test_screening.test_local_provider_valid_mock_response": {
+      "passed": 1
+    },
+    "tests.test_screening.test_reject_excluded_and_wrong_source": {
+      "passed": 1
+    },
+    "tests.test_screening.test_impossible_counts_fail": {
+      "passed": 1
+    },
+    "tests.test_search.test_invalid_route_never_connects": {
+      "passed": 3
+    },
+    "tests.test_search.test_cli_provider_failure": {
+      "passed": 1
+    },
+    "tests.test_search.test_invalid_local_model_fails_closed": {
+      "passed": 1
+    },
+    "tests.test_semantic.test_mismatched_digest": {
+      "passed": 1
+    },
+    "tests.test_semantic.test_hybrid_verification": {
+      "passed": 4
+    },
+    "tests.test_synthetic.test_original_records_round_trip": {
+      "passed": 1
+    },
+    "tests.test_synthetic.test_duplicates": {
+      "passed": 1
+    },
+    "tests.test_synthetic.test_reject_invalid_dataset": {
+      "passed": 5
+    },
+    "tests.test_synthetic.test_source_isolation": {
+      "passed": 1
+    },
+    "tests.test_synthetic.test_real_ranking_and_persistence": {
+      "passed": 1
+    },
+    "tests.test_trace_regions.test_region_and_workspace_on_writes_and_reads": {
+      "passed": 4
+    },
+    "tests.test_trace_regions.test_invalid_endpoint_before_secret_access": {
+      "passed": 12
+    },
+    "tests.test_trace_regions.test_invalid_workspace_and_preview_do_not_read_key": {
+      "passed": 1
+    },
+    "tests.test_trace_regions.test_credential_precedence": {
+      "passed": 1
+    },
+    "tests.test_trace_regions.test_refusal_no_redirect_retry_or_fallback": {
+      "passed": 10
+    },
+    "tests.test_trace_regions.test_bad_metadata_cannot_confirm_export": {
+      "passed": 3
+    },
+    "tests.test_trace_regions.test_delayed_indexing_only_retries_get": {
+      "passed": 2
+    },
+    "tests.test_workflow.test_validate_before_search": {
+      "passed": 4
+    },
+    "tests.test_workflow.test_route_and_reopen": {
+      "passed": 4
+    },
+    "tests.test_workflow.test_zero_eligible": {
+      "passed": 1
+    },
+    "tests.test_workflow.test_public_route_does_not_forward_user_question": {
+      "passed": 1
+    },
+    "tests.test_workflow.test_reject_mixed_retrieval": {
+      "passed": 1
+    },
+    "tests.test_workflow.test_bad_provider_preserves_successes": {
+      "passed": 1
+    },
+    "tests.test_workflow.test_tracing_blocked": {
+      "passed": 1
+    }
+  }
+}

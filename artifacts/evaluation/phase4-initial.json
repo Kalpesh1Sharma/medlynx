@@ -1,0 +1,175 @@
+[
+  {
+    "record_id": "SYN001",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 1183,
+    "outcome": "accepted",
+    "input_tokens": 230,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 240
+    }
+  },
+  {
+    "record_id": "SYN001",
+    "task": "review",
+    "attempt": 1,
+    "milliseconds": 1266,
+    "outcome": "accepted",
+    "input_tokens": 235,
+    "output_tokens": 32,
+    "reading": {
+      "metformin_events": 12,
+      "comparator_events": 20,
+      "role": "compared"
+    }
+  },
+  {
+    "record_id": "SYN002",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 1013,
+    "outcome": "accepted",
+    "input_tokens": 221,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 320
+    }
+  },
+  {
+    "record_id": "SYN002",
+    "task": "review",
+    "attempt": 1,
+    "milliseconds": 1243,
+    "outcome": "accepted",
+    "input_tokens": 226,
+    "output_tokens": 32,
+    "reading": {
+      "metformin_events": 24,
+      "comparator_events": 16,
+      "role": "compared"
+    }
+  },
+  {
+    "record_id": "SYN003",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 872,
+    "outcome": "unsupported",
+    "input_tokens": 186,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 500
+    }
+  },
+  {
+    "record_id": "SYN003",
+    "task": "screen",
+    "attempt": 2,
+    "milliseconds": 935,
+    "outcome": "unsupported",
+    "input_tokens": 199,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 500
+    }
+  },
+  {
+    "record_id": "SYN004",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 857,
+    "outcome": "accepted",
+    "input_tokens": 186,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 180
+    }
+  },
+  {
+    "record_id": "SYN005",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 646,
+    "outcome": "accepted",
+    "input_tokens": 165,
+    "output_tokens": 18,
+    "reading": {
+      "design": "animal",
+      "total": 80
+    }
+  },
+  {
+    "record_id": "SYN006",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 753,
+    "outcome": "accepted",
+    "input_tokens": 170,
+    "output_tokens": 19,
+    "reading": {
+      "design": "randomized",
+      "total": 50
+    }
+  },
+  {
+    "record_id": "SYN007",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 780,
+    "outcome": "accepted",
+    "input_tokens": 179,
+    "output_tokens": 20,
+    "reading": {
+      "design": "observational",
+      "total": 600
+    }
+  },
+  {
+    "record_id": "SYN008",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 789,
+    "outcome": "accepted",
+    "input_tokens": 174,
+    "output_tokens": 20,
+    "reading": {
+      "design": "randomized",
+      "total": 160
+    }
+  },
+  {
+    "record_id": "SYN008",
+    "task": "review",
+    "attempt": 1,
+    "milliseconds": 981,
+    "outcome": "unsupported",
+    "input_tokens": 179,
+    "output_tokens": 30,
+    "reading": {
+      "metformin_events": 6,
+      "comparator_events": 7,
+      "role": "unclear"
+    }
+  },
+  {
+    "record_id": "SYN008",
+    "task": "review",
+    "attempt": 2,
+    "milliseconds": 1051,
+    "outcome": "unsupported",
+    "input_tokens": 192,
+    "output_tokens": 30,
+    "reading": {
+      "metformin_events": 6,
+      "comparator_events": 7,
+      "role": "unclear"
+    }
+  }
+]

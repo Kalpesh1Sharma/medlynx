@@ -1,0 +1,35 @@
+{
+  "run_id": "04fc9745-dbf2-4b4a-b392-43605719a2fd",
+  "mode": "rules",
+  "terminal": "verified",
+  "duration_ms": 9498,
+  "timeline": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "summarize",
+    "critic"
+  ],
+  "model_calls": [],
+  "decisions": {
+    "SYN007": "Exclude",
+    "SYN002": "Include",
+    "SYN001": "Include",
+    "SYN004": "Exclude",
+    "SYN003": "Needs Review",
+    "SYN006": "Exclude",
+    "SYN008": "Include",
+    "SYN005": "Exclude"
+  },
+  "matching_drafts": [
+    "911a3054-cfb8-46d9-99e6-c1e42843ee38",
+    "0d862e52-6c23-4c9c-8a0e-aa188d52238a"
+  ]
+}

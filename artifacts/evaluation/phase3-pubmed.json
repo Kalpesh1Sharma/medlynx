@@ -1,0 +1,96 @@
+{
+  "run_id": "1a5db86f-fb56-48e0-88ea-1ae2a54905e4",
+  "mode": "rules",
+  "source": "pubmed",
+  "status": "no_eligible",
+  "steps": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "summarize"
+  ],
+  "duration_ms": 4096,
+  "question": "Which recent PubMed trials investigate metformin and cardiovascular outcomes in adults with type 2 diabetes?",
+  "read_back_verified": true,
+  "retrieval": {
+    "source": "pubmed",
+    "query": "(metformin[tiab] AND cardiovascular[tiab] AND type 2 diabetes[tiab] AND randomized controlled trial[pt]) AND (\"2021/12/19\"[dp] : \"2026/12/19\"[dp])",
+    "retrieved_at": "2026-12-19T16:03:24.102988Z",
+    "status": "ok",
+    "total_matches": 51,
+    "limit": 3,
+    "order": "PubMed relevance",
+    "warnings": [],
+    "retries": 0,
+    "translated_query": "\"metformin\"[Title/Abstract] AND \"cardiovascular\"[Title/Abstract] AND \"type 2 diabetes\"[Title/Abstract] AND \"randomized controlled trial\"[Publication Type] AND 2021/12/19:2026/12/19[Date - Publication]",
+    "index_version": null
+  },
+  "decisions": [
+    {
+      "record_id": "PMID:38763510",
+      "design": "Randomized",
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "cardiovascular",
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "PMID:36129997",
+      "design": "Randomized",
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "human",
+        "adult",
+        "metformin",
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    },
+    {
+      "record_id": "PMID:36152639",
+      "design": "Randomized",
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "metformin",
+        "cardiovascular",
+        "sample_size"
+      ],
+      "conflicts": [],
+      "issues": [],
+      "model_attempts": 0
+    }
+  ],
+  "records": [
+    {
+      "record_id": "PMID:38763510",
+      "publication_year": 2024,
+      "publication_date": "2024 Jul",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38763510/"
+    },
+    {
+      "record_id": "PMID:36129997",
+      "publication_year": 2022,
+      "publication_date": "2022 Sep 22",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36129997/"
+    },
+    {
+      "record_id": "PMID:36152639",
+      "publication_year": 2022,
+      "publication_date": "2022 Nov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36152639/"
+    }
+  ],
+  "synthesis": "No eligible studies to summarize.",
+  "evidence": []
+}

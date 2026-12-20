@@ -1,0 +1,42 @@
+[
+  {
+    "record_id": "example0",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 1404,
+    "outcome": "accepted",
+    "input_tokens": 158,
+    "output_tokens": 15,
+    "reading": {
+      "design": "randomized",
+      "total": 67
+    }
+  },
+  {
+    "record_id": "example1",
+    "task": "screen",
+    "attempt": 1,
+    "milliseconds": 407,
+    "outcome": "accepted",
+    "input_tokens": 146,
+    "output_tokens": 13,
+    "reading": {
+      "design": "observational",
+      "total": null
+    }
+  },
+  {
+    "record_id": "example2",
+    "task": "review",
+    "attempt": 1,
+    "milliseconds": 904,
+    "outcome": "accepted",
+    "input_tokens": 157,
+    "output_tokens": 31,
+    "reading": {
+      "metformin_events": 8,
+      "comparator_events": 4,
+      "role": "compared"
+    }
+  }
+]

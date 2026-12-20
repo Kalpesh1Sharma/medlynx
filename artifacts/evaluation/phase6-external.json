@@ -1,0 +1,67 @@
+{
+  "project": "medlynx-evaluation",
+  "endpoint": "https://aws.api.smith.langchain.com",
+  "method": "Authenticated GET of each root and every child listed by the provider, matched against the local demonstration results",
+  "traces": [
+    {
+      "mode": "hybrid",
+      "status": "confirmed",
+      "trace_id": "869c359e-5406-43ca-a028-bce306e94534",
+      "spans_checked": 12,
+      "child_counts": {
+        "Validate": 1,
+        "Search Agent": 1,
+        "MiniLM and Qdrant": 1,
+        "Eligibility Agent": 2,
+        "Ollama chat": 4,
+        "Summarizer Agent": 1,
+        "Critic Agent": 1
+      },
+      "critic_findings": [
+        0
+      ],
+      "controlled_rejections": 0,
+      "initial_readback_http": 200,
+      "follow_up_http": 200,
+      "checked_at": "2026-12-20T06:56:11.849785+00:00",
+      "terminal": "verified",
+      "approval": "not_requested",
+      "delivery": "not_attempted",
+      "duration_ms": 8841,
+      "retrieval_ms": 40.81,
+      "inference_ms": 8633,
+      "revisions": 0,
+      "retries": 0
+    },
+    {
+      "mode": "rules",
+      "status": "confirmed",
+      "trace_id": "e30f3c43-f32d-4ff7-a584-147c415a8b2e",
+      "spans_checked": 10,
+      "child_counts": {
+        "Validate": 1,
+        "Search Agent": 1,
+        "MiniLM and Qdrant": 1,
+        "Eligibility Agent": 2,
+        "Summarizer Agent": 2,
+        "Critic Agent": 2
+      },
+      "critic_findings": [
+        1,
+        0
+      ],
+      "controlled_rejections": 1,
+      "initial_readback_http": 404,
+      "follow_up_http": 200,
+      "checked_at": "2026-12-20T06:56:15.806885+00:00",
+      "terminal": "verified",
+      "approval": "not_requested",
+      "delivery": "not_attempted",
+      "duration_ms": 71,
+      "retrieval_ms": 20.55,
+      "inference_ms": 0,
+      "revisions": 1,
+      "retries": 0
+    }
+  ]
+}

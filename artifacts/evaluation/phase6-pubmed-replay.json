@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-12-20T04:56:58.940692+00:00",
+  "git_base": "9d528a8",
+  "source_sha256": "f5c867469c4a5a0c81ae64a6b23c387bc2cfc42fa2397d3c10ba679270997433",
+  "dataset": "public-replay",
+  "version": null,
+  "mode": "hybrid",
+  "model": {
+    "tag": "qwen2.5:3b",
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "temperature": 0,
+    "seed": 42,
+    "context": 4608,
+    "max_tokens": 96,
+    "attempt_limit": 2
+  },
+  "revision_budget": 2,
+  "run_id": "b762053b-9543-4dcc-8fc2-937ee52d432f",
+  "terminal": "no_eligible",
+  "ms": 6605,
+  "retrieval_ms": 0.12,
+  "inference_ms": 6292,
+  "calls": 5,
+  "retries": 0,
+  "outcomes": [
+    "accepted",
+    "accepted",
+    "accepted",
+    "accepted",
+    "accepted"
+  ],
+  "findings": [
+    []
+  ],
+  "prior": "606c8a53-9606-4afb-bcb6-c3c6e4ed5304",
+  "decisions": [
+    {
+      "record_id": "PMID:38763510",
+      "verdict": "Needs Review",
+      "failed": [],
+      "missing": [
+        "cardiovascular"
+      ],
+      "model_attempts": 1
+    },
+    {
+      "record_id": "PMID:36129997",
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [
+        "adult",
+        "sample_size"
+      ],
+      "model_attempts": 1
+    },
+    {
+      "record_id": "PMID:36152639",
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [
+        "cardiovascular"
+      ],
+      "model_attempts": 1
+    },
+    {
+      "record_id": "PMID:42815506",
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [],
+      "model_attempts": 1
+    },
+    {
+      "record_id": "PMID:38344820",
+      "verdict": "Exclude",
+      "failed": [
+        "metformin: Metformin is not a treatment comparison (False)"
+      ],
+      "missing": [],
+      "model_attempts": 1
+    }
+  ]
+}

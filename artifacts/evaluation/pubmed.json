@@ -1,0 +1,86 @@
+{
+  "run_id": "c2565071-70ba-4b71-a127-1d756e0a18cc",
+  "operation": "medlynx.search",
+  "source": "pubmed",
+  "query": "(metformin[tiab] AND cardiovascular[tiab] AND type 2 diabetes[tiab] AND randomized controlled trial[pt]) AND (\"2021/12/19\"[dp] : \"2026/12/19\"[dp])",
+  "retrieved_at": "2026-12-19T12:24:15.789563Z",
+  "status": "ok",
+  "hits": [
+    {
+      "record": {
+        "record_id": "PMID:38763510",
+        "source_type": "pubmed",
+        "pmid": "38763510",
+        "title": "Efficacy and Safety of Metformin and Atorvastatin Combination Therapy vs. Monotherapy with Either Drug in Type 2 Diabetes Mellitus and Dyslipidemia Patients (ATOMIC): Double-Blinded Randomized Controlled Trial.",
+        "publication_year": 2024,
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Multicenter Study",
+          "Clinical Trial, Phase III"
+        ],
+        "publication_date": "2024 Jul",
+        "date_source": "Journal/JournalIssue/PubDate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38763510/",
+        "doi": "10.4093/dmj.2023.0077",
+        "abstract_length": 2079
+      },
+      "rank": 1,
+      "similarity": null
+    },
+    {
+      "record": {
+        "record_id": "PMID:36129997",
+        "source_type": "pubmed",
+        "pmid": "36129997",
+        "title": "Glycemia Reduction in Type 2 Diabetes - Microvascular and Cardiovascular Outcomes.",
+        "publication_year": 2022,
+        "publication_types": [
+          "Comparative Study",
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Research Support, N.I.H., Extramural"
+        ],
+        "publication_date": "2022 Sep 22",
+        "date_source": "Journal/JournalIssue/PubDate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36129997/",
+        "doi": "10.1056/NEJMoa2200436",
+        "abstract_length": 2870
+      },
+      "rank": 2,
+      "similarity": null
+    },
+    {
+      "record": {
+        "record_id": "PMID:42815506",
+        "source_type": "pubmed",
+        "pmid": "42815506",
+        "title": "Cardiovascular safety of orforglipron versus insulin glargine in adults with type 2 diabetes at increased cardiovascular risk (ACHIEVE-4): a phase 3, event-driven, randomised, open-label, non-inferiority, active comparator trial.",
+        "publication_year": 2026,
+        "publication_types": [
+          "Journal Article",
+          "Randomized Controlled Trial",
+          "Clinical Trial, Phase III",
+          "Multicenter Study",
+          "Equivalence Trial",
+          "Comparative Study"
+        ],
+        "publication_date": "2026 Oct 17",
+        "date_source": "Journal/JournalIssue/PubDate",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42815506/",
+        "doi": "10.1016/S0140-6736(26)01865-9",
+        "abstract_length": 3945
+      },
+      "rank": 3,
+      "similarity": null
+    }
+  ],
+  "total_matches": 51,
+  "limit": 3,
+  "order": "PubMed relevance",
+  "warnings": [],
+  "retries": 0,
+  "translated_query": "\"metformin\"[Title/Abstract] AND \"cardiovascular\"[Title/Abstract] AND \"type 2 diabetes\"[Title/Abstract] AND \"randomized controlled trial\"[Publication Type] AND 2021/12/19:2026/12/19[Date - Publication]",
+  "index_version": null,
+  "duration_ms": 2454
+}

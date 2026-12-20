@@ -1,0 +1,9 @@
+# Fictional reference set v1
+
+Frozen before any scoring on 20 December 2026. The 10 development cases and 22 held-out cases are AI-authored, independent of the supplied records but patterned on the same question. They share some sentence templates. They are neither expert annotations nor an independent clinical sample. Do not tune against the held-out results or relabel individual errors. A future change informed by a held-out case retires that case from unseen evaluation.
+
+Each JSON record contains ordered source sentences, publication year metadata, manually specified expected facts, one-based supporting sentence numbers, a class, rationale and any fully resolved event fractions in treatment numerator, denominator, comparator numerator, denominator order. Null means unresolved. Two totals denote conflict. The age of a mixed cohort without separate adult results is unresolved. Clinical outcome ambiguity goes to review. Observed receipt of metformin by both arms is outside the comparison. An explicit lottery counts as random allocation. A missing event count does not bar eligibility. The instruction case expects review. Year support is the metadata itself.
+
+Primary metric is exact three-class agreement per record. Include is positive for binary reporting. Score absent fields as correct only when no value is extracted. Evaluate cited spans against reference sentences separately from field accuracy. A valid blocked state is still recorded even if its draft looks good. Each record runs as its own workflow to isolate failures. Compare rules and hybrid on identical inputs. Assess cross-study synthesis and corrupted drafts separately on development data.
+
+Candidate review is required before treating these labels as accepted references. Inspect DEV03, DEV04, DEV06, DEV08, HOLD01, HOLD07, HOLD12, HOLD17 and HOLD20. Record disagreements separately before considering a new benchmark version.

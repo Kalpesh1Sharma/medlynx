@@ -1,0 +1,36 @@
+# Private local configuration and runtime data
+.env*
+!.env.example
+*.pem
+*.key
+langsmith.key
+*.trace.json
+*secret*.json
+*credential*.json
+*token*.json
+client.json
+client_secret*
+self.txt
+private/
+*.sqlite*
+*.db*
+.medlynx/
+.hf/
+.uv-cache/
+.uv-python/
+.venv/
+artifacts/private/
+logs/
+*.log
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+pytest-cache-files-*/
+.ruff_cache/
+.coverage*
+dist/
+build/
+
+# Assessment originals supplied separately by the owner
+/requirements/

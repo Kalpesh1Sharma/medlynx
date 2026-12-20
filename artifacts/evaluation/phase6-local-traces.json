@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "2026-12-20T04:58:04.496998+00:00",
+    "git_base": "9d528a8",
+    "source_sha256": "0f7106535427727c70586cd4b6c091e5cf5316a4aad063eff6fb2c4eb069c6e3",
+    "dataset": "development-pair",
+    "version": null,
+    "mode": "hybrid",
+    "model": {
+      "tag": "qwen2.5:3b",
+      "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+      "temperature": 0,
+      "seed": 42,
+      "context": 2048,
+      "max_tokens": 96,
+      "attempt_limit": 2
+    },
+    "revision_budget": 2,
+    "run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605",
+    "terminal": "verified",
+    "ms": 9087,
+    "retrieval_ms": 121.55,
+    "inference_ms": 8780,
+    "calls": 4,
+    "retries": 0,
+    "outcomes": [
+      "accepted",
+      "accepted",
+      "accepted",
+      "accepted"
+    ],
+    "findings": [
+      []
+    ],
+    "trace": {
+      "status": "local_only",
+      "spans": [
+        {
+          "id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605",
+          "name": "Medlynx evaluation",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:04.496998+00:00",
+          "end_time": "2026-12-20T04:58:13.584287+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 9087,
+            "terminal": "verified",
+            "approval": "not_requested",
+            "delivery": "not_attempted",
+            "retrieval_ms": 121.55,
+            "inference_ms": 8780,
+            "retries": 0,
+            "revisions": 0,
+            "findings": 0,
+            "include": 2,
+            "exclude": 0,
+            "needs_review": 0
+          }
+        },
+        {
+          "id": "9b51bf60-ee3a-4fff-913f-7203405fdd23",
+          "name": "Validate",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:04.521208+00:00",
+          "end_time": "2026-12-20T04:58:04.521208+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.35
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "d074865a-a09a-4646-906a-c576d3e75b12",
+          "name": "Search Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:04.524532+00:00",
+          "end_time": "2026-12-20T04:58:04.646072+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 121.55
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "f1546da8-82b1-4001-a931-dc6442134fe3",
+          "name": "MiniLM and Qdrant",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:04.524532+00:00",
+          "end_time": "2026-12-20T04:58:04.644643+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 121.28
+          },
+          "parent_run_id": "d074865a-a09a-4646-906a-c576d3e75b12"
+        },
+        {
+          "id": "4ce9b3b4-fd29-4dde-8b4f-59f27ffa26d0",
+          "name": "Eligibility Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:04.648071+00:00",
+          "end_time": "2026-12-20T04:58:10.739972+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 6091.44
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "96f0f51e-9d20-4419-b83d-dc891215d169",
+          "name": "Ollama chat",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:04.741211+00:00",
+          "end_time": "2026-12-20T04:58:10.739445+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 5998.53,
+            "attempt": 1,
+            "input_tokens": 183,
+            "output_tokens": 19
+          },
+          "parent_run_id": "4ce9b3b4-fd29-4dde-8b4f-59f27ffa26d0"
+        },
+        {
+          "id": "8de83154-8e7a-4cd7-978d-e24d2661dae3",
+          "name": "Eligibility Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:10.758907+00:00",
+          "end_time": "2026-12-20T04:58:11.290728+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 530.73
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "4cce93a2-13f8-4925-8cfb-3a0b2bb39c05",
+          "name": "Ollama chat",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:10.760911+00:00",
+          "end_time": "2026-12-20T04:58:11.290728+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 529.53,
+            "attempt": 1,
+            "input_tokens": 183,
+            "output_tokens": 19
+          },
+          "parent_run_id": "8de83154-8e7a-4cd7-978d-e24d2661dae3"
+        },
+        {
+          "id": "ad6490b2-bfbe-4eed-bed2-4318b617d730",
+          "name": "Summarizer Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:11.291253+00:00",
+          "end_time": "2026-12-20T04:58:11.291253+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 2.95
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "c6067733-6eec-4de0-9486-85a312fb7dbf",
+          "name": "Critic Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:11.291253+00:00",
+          "end_time": "2026-12-20T04:58:13.570985+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 2270.48,
+            "findings": 0
+          },
+          "parent_run_id": "cb5a9f02-6a97-4a74-8194-ebe0cb205605"
+        },
+        {
+          "id": "ccdb7290-a74a-4bb1-8fa9-578e40c33301",
+          "name": "Ollama chat",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:11.291253+00:00",
+          "end_time": "2026-12-20T04:58:12.802206+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 1497.83,
+            "attempt": 1,
+            "input_tokens": 175,
+            "output_tokens": 30
+          },
+          "parent_run_id": "c6067733-6eec-4de0-9486-85a312fb7dbf"
+        },
+        {
+          "id": "c2ce4b7c-b864-4780-8b59-8671a0643ada",
+          "name": "Ollama chat",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:12.805885+00:00",
+          "end_time": "2026-12-20T04:58:13.556351+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 750.45,
+            "attempt": 1,
+            "input_tokens": 175,
+            "output_tokens": 31
+          },
+          "parent_run_id": "c6067733-6eec-4de0-9486-85a312fb7dbf"
+        }
+      ]
+    }
+  },
+  {
+    "timestamp": "2026-12-20T04:58:13.629869+00:00",
+    "git_base": "9d528a8",
+    "source_sha256": "0f7106535427727c70586cd4b6c091e5cf5316a4aad063eff6fb2c4eb069c6e3",
+    "dataset": "development-pair",
+    "version": null,
+    "mode": "rules",
+    "model": null,
+    "revision_budget": 2,
+    "run_id": "8325da1c-dd13-40e7-be7c-51756b930cea",
+    "terminal": "verified",
+    "ms": 76,
+    "retrieval_ms": 29.09,
+    "inference_ms": 0,
+    "calls": 0,
+    "retries": 0,
+    "outcomes": [],
+    "findings": [
+      [
+        "CLINICAL-1"
+      ],
+      []
+    ],
+    "trace": {
+      "status": "local_only",
+      "spans": [
+        {
+          "id": "8325da1c-dd13-40e7-be7c-51756b930cea",
+          "name": "Medlynx evaluation",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.629869+00:00",
+          "end_time": "2026-12-20T04:58:13.706316+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 76,
+            "terminal": "verified",
+            "approval": "not_requested",
+            "delivery": "not_attempted",
+            "retrieval_ms": 29.09,
+            "inference_ms": 0,
+            "retries": 0,
+            "revisions": 1,
+            "findings": 1,
+            "include": 2,
+            "exclude": 0,
+            "needs_review": 0
+          }
+        },
+        {
+          "id": "e16659f7-f584-4deb-8ffc-0abb9d0a8f36",
+          "name": "Validate",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.649292+00:00",
+          "end_time": "2026-12-20T04:58:13.649292+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.02
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "0f57f177-2a30-4031-8d8b-d206e57929b1",
+          "name": "Search Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.651535+00:00",
+          "end_time": "2026-12-20T04:58:13.681403+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 29.09
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "d7ef0222-e79d-41ed-89c6-c7eb51a05215",
+          "name": "MiniLM and Qdrant",
+          "session_name": "medlynx-evaluation",
+          "run_type": "tool",
+          "start_time": "2026-12-20T04:58:13.651535+00:00",
+          "end_time": "2026-12-20T04:58:13.681403+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 29.02
+          },
+          "parent_run_id": "0f57f177-2a30-4031-8d8b-d206e57929b1"
+        },
+        {
+          "id": "175b34b6-289e-4064-8995-69f1f95fcdec",
+          "name": "Eligibility Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.683914+00:00",
+          "end_time": "2026-12-20T04:58:13.684913+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.61
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "0473f1da-4176-4ac8-bfb6-4cba6a072708",
+          "name": "Eligibility Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.686913+00:00",
+          "end_time": "2026-12-20T04:58:13.686913+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.64
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "f84422aa-0340-4e8d-b9b9-d41dc50fba42",
+          "name": "Summarizer Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.689912+00:00",
+          "end_time": "2026-12-20T04:58:13.689912+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.41
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "ab0b47d9-80d6-4827-82d6-edef1e56c118",
+          "name": "Critic Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.692912+00:00",
+          "end_time": "2026-12-20T04:58:13.693912+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 1.44,
+            "findings": 1
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea",
+          "error": "controlled_draft_rejected"
+        },
+        {
+          "id": "3f91c030-afd4-4f24-8878-120a5cb7674d",
+          "name": "Summarizer Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.695912+00:00",
+          "end_time": "2026-12-20T04:58:13.696912+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 0.41
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        },
+        {
+          "id": "89d93163-2f92-460d-a54d-abf1d6a10115",
+          "name": "Critic Agent",
+          "session_name": "medlynx-evaluation",
+          "run_type": "chain",
+          "start_time": "2026-12-20T04:58:13.699533+00:00",
+          "end_time": "2026-12-20T04:58:13.700543+00:00",
+          "inputs": {},
+          "outputs": {
+            "duration_ms": 1.25,
+            "findings": 0
+          },
+          "parent_run_id": "8325da1c-dd13-40e7-be7c-51756b930cea"
+        }
+      ]
+    }
+  }
+]

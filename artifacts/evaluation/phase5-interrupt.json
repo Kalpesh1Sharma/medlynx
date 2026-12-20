@@ -1,0 +1,49 @@
+{
+  "run_id": "fa99567f-8845-4f3f-94ba-2df948c53751",
+  "mode": "hybrid",
+  "source": "synthetic",
+  "timeline": [
+    "validate",
+    "retrieve",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "screen",
+    "summarize",
+    "critic",
+    "prepare",
+    "human",
+    "summarize",
+    "critic",
+    "prepare",
+    "human"
+  ],
+  "reviewer": "simulated changes then rejection, each in a fresh Python process",
+  "checkpoints": [
+    {
+      "version": 1,
+      "terminal": "awaiting_review",
+      "critic": "verified",
+      "cumulative_local_calls": 12
+    },
+    {
+      "version": 2,
+      "terminal": "awaiting_review",
+      "critic": "verified",
+      "cumulative_local_calls": 15
+    },
+    {
+      "version": 2,
+      "terminal": "rejected",
+      "critic": "verified",
+      "cumulative_local_calls": 15
+    }
+  ],
+  "saved_versions_match": true,
+  "delivery_reservations": 0,
+  "gmail_calls": 0
+}

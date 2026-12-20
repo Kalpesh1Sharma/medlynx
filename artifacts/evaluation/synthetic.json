@@ -1,0 +1,170 @@
+{
+  "run_id": "3918d085-2966-4bf5-a84b-d9784d622b13",
+  "operation": "medlynx.search",
+  "source": "synthetic",
+  "query": "cardiovascular outcomes with metformin in adults with type 2 diabetes",
+  "retrieved_at": "2026-12-19T12:24:44.996516Z",
+  "status": "ok",
+  "hits": [
+    {
+      "record": {
+        "record_id": "SYN007",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Metformin use and cardiovascular events in an observational cohort",
+        "publication_year": 2024,
+        "publication_types": [
+          "Observational Study"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 404
+      },
+      "rank": 1,
+      "similarity": 0.8545713624482596
+    },
+    {
+      "record": {
+        "record_id": "SYN002",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Cardiovascular outcomes with metformin compared with placebo",
+        "publication_year": 2022,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 534
+      },
+      "rank": 2,
+      "similarity": 0.8371440458077267
+    },
+    {
+      "record": {
+        "record_id": "SYN001",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Metformin and cardiovascular events in adults with type 2 diabetes",
+        "publication_year": 2019,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 571
+      },
+      "rank": 3,
+      "similarity": 0.8202628316000473
+    },
+    {
+      "record": {
+        "record_id": "SYN004",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Earlier randomized metformin cardiovascular trial",
+        "publication_year": 2014,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 364
+      },
+      "rank": 4,
+      "similarity": 0.7948231205220885
+    },
+    {
+      "record": {
+        "record_id": "SYN003",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Metformin and cardiovascular events in a randomized adult diabetes trial",
+        "publication_year": 2021,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 417
+      },
+      "rank": 5,
+      "similarity": 0.7654499294417894
+    },
+    {
+      "record": {
+        "record_id": "SYN006",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "A small randomized cardiovascular trial of metformin",
+        "publication_year": 2023,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 278
+      },
+      "rank": 6,
+      "similarity": 0.7313527387268421
+    },
+    {
+      "record": {
+        "record_id": "SYN008",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Randomized metformin study of cardiovascular events",
+        "publication_year": 2020,
+        "publication_types": [
+          "Randomized Controlled Trial"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 301
+      },
+      "rank": 7,
+      "similarity": 0.7154117835645787
+    },
+    {
+      "record": {
+        "record_id": "SYN005",
+        "source_type": "synthetic",
+        "pmid": null,
+        "title": "Metformin and cardiovascular injury in a mouse model",
+        "publication_year": 2020,
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_date": null,
+        "date_source": null,
+        "url": null,
+        "doi": null,
+        "abstract_length": 339
+      },
+      "rank": 8,
+      "similarity": 0.6308655649153828
+    }
+  ],
+  "total_matches": 8,
+  "limit": 8,
+  "order": "cosine desc, record_id asc",
+  "warnings": [],
+  "retries": 0,
+  "translated_query": null,
+  "index_version": "60f614dc8cb770586b5e899abff0431e48aac08541e7bba376e44055b7a5936e",
+  "duration_ms": 9043
+}
